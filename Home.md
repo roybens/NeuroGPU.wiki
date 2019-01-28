@@ -41,3 +41,6 @@ this will create a bin folder, to run cd to bin and type:
 In the Code folder there is a python file name test_output.py copy it to the data folder you are testing and run
 Python test_output.py
 if you get pass then the output is good!
+
+## Profiling & Performance issues
+There are two profiling reports one for each version of the code, I think the main performance issue is the low utilization of the GPU <10%. Please advise if there are other approaches that can increase performance
