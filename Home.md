@@ -37,3 +37,7 @@ make
 this will create a bin folder, to run cd to bin and type:
 ./neuroGPU
 
+## Testing the output
+In the Code folder there is a python file name test_output.py copy it to the data folder you are testing and run
+Python test_output.py
+if you get pass then the output is good!
