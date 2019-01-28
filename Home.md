@@ -33,14 +33,23 @@ In this version we have divided the code to several global kernels which brings 
 
 ## Build & Run:
 Each of the code folder go into the src folder type:
+
 `make`
+
 this will create a bin folder, to run cd to bin and type:
+
 `./neuroGPU`
 
 ## Testing the output
 In the Code folder there is a python file name test_output.py copy it to the data folder you are testing and run
+
 `Python test_output.py`
+
 if you get pass then the output is good!
 
 ## Profiling & Performance issues
-There are two profiling reports one for each version of the code, I think the main performance issue is the low utilization of the GPU <10%. Please advise if there are other approaches that can increase performance
+There are two profiling reports one for each version of the code, I think the main performance issue is the low utilization of the GPU oneKernel version we get ~ 10%:
+![OneKernel](https://github.com/roybens/NeuroGPU/blob/master/Images/OneKernel.PNG)
+
+And in the splitted version we get 3.6% allthough runtime is very similiar:
+
