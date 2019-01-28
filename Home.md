@@ -45,7 +45,15 @@ In the Code folder there is a python file name test_output.py copy it to the dat
 
 `Python test_output.py`
 
-if you get pass then the output is good!
+`pass results are good`
+
+if you get pass then the output is good! otherwise there might be a problem:
+
+`error:: results are out of physiological bounds`
+
+In that case please shoot me an email: roy.benshalom@ucsf.edu
+
+
 
 ## Profiling & Performance issues
 There are two profiling reports one for each version of the code, I think the main performance issue is the low utilization of the GPU oneKernel version we get ~ 10%:
