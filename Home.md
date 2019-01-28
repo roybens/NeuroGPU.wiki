@@ -24,3 +24,16 @@ then we parallel solve the matrix to get the Volts at the current step in the fu
 
 ## Important comments:
 When calling the global  kernel  the x diemnsion of the block is set to 32 no matter how big the neuron is (how many compartments it has) if the neuron had only 32 compartments each thread in the block is responsible on updating the specific element in the tridiagonal matrix for the segments it is responsible of. Usually neurons have much more than 32 compartments/segments but i make sure they will be a multiplication of 32 and then we use instruction level parallelism to simulate multiple compartments at the same thread.
+
+## Code Versions:
+### OneKernel:
+In this version we have only one global kernel that calls several device kernels. The main changes in this code were made that I moved ModelStates to global memory from registers, and using grid stride loops.
+### Splitted:
+In this version we have divided the code to several global kernels which brings some overhead of copying memory, but should be better in hiding latency of memory transfers. 
+
+## Build & Run:
+Each of the code folder go into the src folder type:
+make
+this will create a bin folder, to run cd to bin and type:
+./neuroGPU
+
