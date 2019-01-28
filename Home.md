@@ -52,4 +52,4 @@ There are two profiling reports one for each version of the code, I think the ma
 ![OneKernel](https://github.com/roybens/NeuroGPU/blob/master/Images/OneKernel.PNG)
 
 And in the splitted version we get 3.6% allthough runtime is very similiar:
-
+![Splitted version](https://github.com/roybens/NeuroGPU/blob/master/Images/Splitted.PNG)
