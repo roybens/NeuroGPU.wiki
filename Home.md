@@ -56,8 +56,8 @@ In that case please shoot me an email: roy.benshalom@ucsf.edu
 
 
 ## Profiling & Performance issues
-There are two profiling reports one for each version of the code, I think the main performance issue is the low utilization of the GPU oneKernel version we get ~ 10%:
+There are two profiling reports one for each version of the code, I think the main performance issue is the low utilization of the GPU [oneKernel](https://github.com/roybens/NeuroGPU/tree/master/Code/OneKernel/src) version we get ~ 10%:
 ![OneKernel](https://github.com/roybens/NeuroGPU/blob/master/Images/OneKernel.PNG)
 
-And in the splitted version we get 3.6% allthough runtime is very similiar:
+And in the [splitted](https://github.com/roybens/NeuroGPU/tree/master/Code/Splitted/src)version we get 3.6% allthough runtime is very similiar:
 ![Splitted version](https://github.com/roybens/NeuroGPU/blob/master/Images/Splitted.PNG)
