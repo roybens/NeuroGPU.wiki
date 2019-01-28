@@ -33,13 +33,13 @@ In this version we have divided the code to several global kernels which brings 
 
 ## Build & Run:
 Each of the code folder go into the src folder type:
-make
+`make`
 this will create a bin folder, to run cd to bin and type:
-./neuroGPU
+`./neuroGPU`
 
 ## Testing the output
 In the Code folder there is a python file name test_output.py copy it to the data folder you are testing and run
-Python test_output.py
+`Python test_output.py`
 if you get pass then the output is good!
 
 ## Profiling & Performance issues
