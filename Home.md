@@ -61,3 +61,69 @@ There are two profiling reports one for each version of the code, I think the ma
 
 And in the [splitted](https://github.com/roybens/NeuroGPU/tree/master/Code/Splitted/src)version we get 3.6% allthough runtime is very similiar:
 ![Splitted version](https://github.com/roybens/NeuroGPU/blob/master/Images/Splitted.PNG)
+
+## Output
+After running in the terminal window output should look like this:
+
+`Start reading file - ReadSerialNeuronData() ../Data/BasicConstSegP.csv
+512.000000000
+printing line 512.000000000
+241.000000000
+*213.000000000
+*324.000000000
+6.000000000
+128.000000000
+252.000000000
+*3.5
+*4*
+*5*
+*6*
+*7*
+*8*
+*8.5*
+*9*
+*10*
+*929.000000000
+25.000000000
+25.000000000
+24.000000000
+done with mallocsdone reding
+****
+Start reading file - ReadSimData()
+1.00000
+00000
+1
+
+0
+
+2
+
+ ntempnsets241
+ 1024
+done filling paramsreading file ../Data/BasicConst[(null)] - Starting...
+Checking for multiple GPUs...
+CUDA-capable device count: 2
+> GPU0 = "       Tesla T4" IS  capable of Peer-to-Peer (P2P)
+> GPU1 = "       Tesla T4" IS  capable of Peer-to-Peer (P2P)
+
+Checking GPU(s) for support of peer to peer memory access...
+> Peer access from Tesla T4 (GPU1) -> Tesla T4 (GPU0) : Yes
+after check peer p2pCapableGPUs[0] is 0
+leaving enablepeeraccessafter enable peer p2pCapableGPUs[0] is 0
+done enablePeerAccess
+in stefork
+calling initframework p2pCapableGPUs[i] is 0
+in initframework
+done with all init framework
+done initframework dev0 curr Kernel is 1024
+calling kernel dev0
+in mallocing loop
+******
+offset is0
+Asking 8736 bytes, 0+8736*1
+kernel not ran yet
+kernel ran before memcpyasync currkernel run is 1024
+done copying*&*&*&*&*&*&*
+done synch0
+it took 20902.156250 ms
+printing ../Data/VHotP.dat size is 3244032`
